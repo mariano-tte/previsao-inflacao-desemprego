@@ -1,3 +1,4 @@
 modelo,RMSE
-Ingênua (último valor),3.965254720695759
-"ARIMA(2,0,0)",4.615742648408806
+Ingênua (1 passo),5.152310161471259
+"ARIMA(2,0,0) (1 passo)",4.61574264841681
+Ingênua (20 passos),3.965254720695759
